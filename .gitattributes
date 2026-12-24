@@ -1,0 +1,13 @@
+
+# 의존성 및 빌드 결과물 제외
+**/node_modules/** linguist-vendored
+**/.next/** linguist-generated
+**/dist/** linguist-generated
+**/build/** linguist-generated
+
+# 실제 프로젝트 코드 분석
+*.py linguist-detectable=true
+*.ts linguist-detectable=true
+*.tsx linguist-detectable=true
+*.js linguist-detectable=true
+*.css linguist-detectable=true
