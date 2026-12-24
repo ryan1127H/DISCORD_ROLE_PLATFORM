@@ -80,7 +80,7 @@ export default function Home() {
     }
 
     if (file.size > MAX_FILE_SIZE) {
-      setMessage("이미지 파일은 1MB 이하만 업로드할 수 있어.");
+      setMessage("이미지 파일은 1MB 이하만 업로드할 수 있어요.");
       return;
     }
 
@@ -104,17 +104,17 @@ export default function Home() {
       !roleName.trim() ||
       !previewNickname.trim()
     ) {
-      setMessage("모든 필수 항목을 입력해 줘.");
+      setMessage("모든 필수 항목을 입력해 주세여ㅕㅕ");
       return;
     }
 
     if (!/^\d{17,20}$/.test(discordId.trim())) {
-      setMessage("올바른 Discord 사용자 ID를 입력해 줘.");
+      setMessage("올바른 Discord 사용자 ID를 입력해 주세여");
       return;
     }
 
     if (!roleIcon) {
-      setMessage("역할 아이콘 이미지를 첨부해 줘.");
+      setMessage("역할 아이콘 이미지를 첨부해 주세여");
       return;
     }
 
@@ -141,11 +141,11 @@ export default function Home() {
 
       if (!response.ok) {
         throw new Error(
-          data.message || "신청 중 오류가 발생했어. 다시 시도해 줘.",
+          data.message || "신청 중 오류가 발생했어. 다시 시도해 주세여",
         );
       }
 
-      setMessage("신청이 완료댓어요 디스코드에서 본인 확인을 진행해 주세요!");
+      setMessage("신청이 완료댓어요 디스코드에서 본인 확인을 진행해 주세여!");
       setDiscordName("");
       setDiscordId("");
       setRoleName("");
@@ -153,7 +153,7 @@ export default function Home() {
       setRoleIcon(null);
     } catch (error) {
       setMessage(
-        error instanceof Error ? error.message : "서버 오류가 발생했어.",
+        error instanceof Error ? error.message : "서버 오류가 발생했어요",
       );
     } finally {
       setLoading(false);
